@@ -1,5 +1,7 @@
 # AlertKit
 
+[![CI](https://github.com/Fyp111/AlertKit/actions/workflows/ci.yml/badge.svg)](https://github.com/Fyp111/AlertKit/actions/workflows/ci.yml)
+
 可移植、可扩展的自定义弹窗组件库（SwiftUI，零第三方依赖）。从参考工程 `AlertManager` 重构而来。
 
 ## 定位（先看这里）
