@@ -10,7 +10,7 @@
 ## 安装
 
 ```swift
-.package(path: "AlertKit")   // 或远端 URL
+.package(url: "https://github.com/fuyunpeng/AlertKit.git", from: "0.1.0")
 ```
 
 产品：`AlertKit`（核心，必选）、`AlertKitExamples`（可选：协议弹窗示例 + Demo 页）。
